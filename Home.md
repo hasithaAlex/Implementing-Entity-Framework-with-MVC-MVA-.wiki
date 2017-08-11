@@ -1,4 +1,4 @@
 ### Install EntityFramework
-**PM> Install-Package EntityFramework**
+<pre>PM> Install-Package EntityFramework</pre>
 
 
