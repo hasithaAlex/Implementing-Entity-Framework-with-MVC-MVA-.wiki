@@ -38,16 +38,13 @@ PM> Install-Package Glimpse.ef6
 <pre>
 PM> Enable-Migrations
 </pre>
+
 <pre>
-PM> EnableAutomaticMigrations
+PM> Enable-Migrations -EnableAutomaticMigrations -Force
 </pre>
 
 <pre>
-PM> Enable-Migrations -EnableAutomaticMigrations -force
-</pre>
-
-<pre>
-Update-Database -Force
+PM> Update-Database -Force
 </pre> 
 
 to active go to [http://domain/glimpse.axd]
