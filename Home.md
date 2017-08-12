@@ -26,3 +26,7 @@ namespace WebApplication01.Models
 }
 </pre>
 
+### Install Glimpse
+<pre>
+PM> Install-Package Glimpse.Mvc5
+</pre>
