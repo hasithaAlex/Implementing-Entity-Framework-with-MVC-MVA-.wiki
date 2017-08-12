@@ -33,4 +33,21 @@ PM> Install-Package Glimpse.Mvc5
 <pre>
 PM> Install-Package Glimpse.ef6
 </pre>
+
+### Update Database and tables
+<pre>
+PM> Enable-Migrations
+</pre>
+<pre>
+PM> EnableAutomaticMigrations
+</pre>
+
+<pre>
+PM> Enable-Migrations -EnableAutomaticMigrations -force
+</pre>
+
+<pre>
+Update-Database -Force
+</pre> 
+
 to active go to [http://domain/glimpse.axd]
