@@ -30,3 +30,7 @@ namespace WebApplication01.Models
 <pre>
 PM> Install-Package Glimpse.Mvc5
 </pre>
+<pre>
+PM> Install-Package Glimpse.ef6
+</pre>
+to active go to [http://domain/glimpse.axd]
