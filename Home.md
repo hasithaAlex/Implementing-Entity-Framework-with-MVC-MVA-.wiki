@@ -34,7 +34,7 @@ PM> Install-Package Glimpse.Mvc5
 PM> Install-Package Glimpse.ef6
 </pre>
 
-### Update Database and tables
+### Update tables according to the Model
 <pre>
 PM> Enable-Migrations
 </pre>
