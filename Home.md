@@ -47,51 +47,5 @@ PM> Enable-Migrations -EnableAutomaticMigrations -Force
 PM> Update-Database -Force
 </pre> 
 
-### View and Save Using EF Methods
-<pre>
-    [Table(name: "Artist")]
-    public class Artist
-    {
-        public int ArtistID { get; set; }
-
-        [Required]
-        [StringLength(100,MinimumLength =2)]
-        public string Name { get; set; }
-    }
-</pre> 
-
-<pre>
-    public class ArtistsController : Controller
-    {
-        MusicStoreDataContext context = new MusicStoreDataContext();
-        // GET: Artists
-        public ActionResult Index()
-        {
-            return View(context.Artists.ToList());
-        }
-
-        public ActionResult Create()
-        {
-            return View();
-        }
-
-        [HttpPost()]
-        public ActionResult Create(Artist artist)
-        {
-            if (!ModelState.IsValid)
-                return View(artist);
-
-            context.Artists.Add(artist);
-            context.SaveChanges();
-            return RedirectToAction("Index");
-        }
-    }
-</pre>
-
-
-<pre>
-
-</pre>
-
 
 to active go to [http://domain/glimpse.axd]
