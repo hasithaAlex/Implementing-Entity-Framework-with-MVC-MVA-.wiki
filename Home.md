@@ -44,6 +44,10 @@ PM> Enable-Migrations -EnableAutomaticMigrations -Force
 </pre>
 
 <pre>
+PM> Add-Migration
+</pre>
+
+<pre>
 PM> Update-Database -Force
 </pre> 
 
